@@ -1,6 +1,6 @@
 # Financial-blog
 
-A personal writing blog about money notes, not a finance tracker. This is not Ledgerly (`finance-tracker`).
+A personal writing blog about money, with registration, login, and post editing.
 
 The UI is a Create React App client (`my-app`). The API is Express + MongoDB (`api`), with cookie JWT for register/login and post CRUD.
 
